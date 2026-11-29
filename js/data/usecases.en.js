@@ -572,5 +572,26 @@ window.translations.en.useCases = [
 
   icon: "truck",
   tags: ["warehouse", "dock", "loading", "queue", "fleet", "WMS"]
+},
+  {
+  industry: "datacenter",
+  industryLabel: "Data Center / IT",
+  title: "Prometheus, Zabbix, Wazuh — and the incident still waits for someone to notice",
+  video: { id: "MxeYH8YhGgI", duration: "2:59" },
+  kpiBadge: "54% of serious outages cost >$100K · human error in up to 80% · tool sprawl the #1 ops stressor",
+  ttvBadge: "Runs on the monitoring you already have — first model in 1–2 weeks",
+
+  pain:
+    "A data center rarely lacks monitoring — it has too much of it. Prometheus scrapes metrics, Zabbix watches the hosts, Wazuh guards security, each with its own dashboard and its own alert channel. What none of them owns is the moment after the alert: who is responsible, whether they saw it, whether it was actually fixed. So an outage is often spotted by whoever happened to open a dashboard, an alert drowns in a noisy channel, and reconstructing a single incident means stitching logs and screens from three or four systems by hand. " +
+    "The stakes are not abstract: in Uptime Institute's 2024 outage analysis, 54% of operators said their most recent serious outage cost more than $100,000 and roughly one in five topped $1 million, while human error is a factor in 66–80% of outages. Splunk's 2025 observability survey puts tool sprawl as the single biggest source of operational stress.",
+
+  how:
+    "MITE connects on top of the tools already in place — point it at the Prometheus address and it pulls the metrics itself; no agents are installed on the servers. Everything a technical specification asks for lands on one dashboard: Linux servers down to per-core load and disk wait, Docker and its limits, the Kubernetes control plane, nodes, pods and quotas, PostgreSQL connections and locks, Nginx response codes, Kafka consumer lag, object storage. Your existing alert rules keep working — Alertmanager stays the source, MITE only adds a recipient. When something fires, the incident is routed to the person responsible by role, in Telegram, and becomes a task; the release is rolled back, MITE closes the incident and records how long it lasted. History accumulates for workload analysis and capacity planning.",
+
+  result:
+    "The gap between 'an alert fired' and 'the incident is resolved' closes. An outage reaches a specific person in seconds instead of waiting for someone to notice, every message goes to a role rather than a name, and it is always visible who picked it up and when. Reviewing an incident drops from a cross-system hunt to minutes, because the deviation, the actions and the resolution time sit in one place.",
+
+  icon: "chart",
+  tags: ["data center", "IT monitoring", "observability", "Prometheus", "Zabbix", "Kubernetes", "incident", "on-call"]
 }
 ];
