@@ -593,5 +593,25 @@ window.translations.en.useCases = [
 
   icon: "chart",
   tags: ["data center", "IT monitoring", "observability", "Prometheus", "Zabbix", "Kubernetes", "incident", "on-call"]
-}
+  },
+  {
+    industry: "retail",
+    industryLabel: "Fuel station network",
+    title: "Fuel losses seen the same day, not at the month-end stock count",
+    video: { id: "eN2P2gGkZW4", duration: "4:56" },
+    kpiBadge: "↓ Stock-count shortfalls · ↓ LPG stoppages · ↑ Repairs by forecast",
+    ttvBadge: "Works on top of the forecourt system, tank gauges and power grid",
+
+    pain:
+      "A fuel station network has plenty of data, but it sits in different systems. Sales and dispenser errors are in the forecourt system, tank level and temperature in the tank gauges, LPG pressure in its own system, delivery notes with the tanker. They are reconciled once a month at the stock count, and by then it is impossible to tell where the fuel went: at delivery, in a dispenser or in a tank. In a heat wave the station has to suspend LPG sales, and drivers only find out at the dispenser.",
+
+    how:
+      "MITE collects what the station already has: sales and volume for every nozzle from the forecourt system, level, temperature and water at the bottom from the tanks, pressure and temperature from the LPG vessels. Over Modbus it adds the power grid: mains voltage and the current of every dispenser and pump. Where there is no data, sensors go on fridges and on car wash compressors and pumps. External sources come on top: weather, delivery notes, tankers on the way, EV chargers. MITE constantly matches deliveries, sales and stock, builds forecasts and assigns tasks: to the manager when a delivery is short, to the calibration engineer when a dispenser pours more than it shows, to the mechanic before a pump fails. If LPG sales will most likely have to be suspended, drivers are warned in advance in the app.",
+
+    result:
+      "A short delivery is visible on delivery day, while the tanker is still at the station. Dispenser over-pouring or a leak is visible the same day, and it is immediately clear where the fuel went: at delivery, in a dispenser or in a tank. LPG stoppages are seen in advance, and repairs follow the forecast instead of breakdowns. Car wash, café, energy and EV chargers are in the same window.",
+
+    icon: "drop",
+    tags: ["fuel station", "fuel", "tanks", "tank gauge", "dispensers", "LPG", "short delivery", "stock count", "car wash", "forecourt"]
+  }
 ];

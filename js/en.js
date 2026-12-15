@@ -197,7 +197,7 @@ window.translations.en = {
   "uc.video.cta": "Watch it work",
   "uc.video.close": "Close video",
   "useReal.eyebrow": "Real use cases",
-  "useReal.title": "20 scenarios: pain → execution → measurable outcome",
+  "useReal.title": "22 scenarios: pain → execution → measurable outcome",
   "useReal.subtitle":
     "Each scenario shows a real operational problem, how it is executed in MITE, and the measurable outcome. " +
 "No theory — only real processes you can launch and scale.",
