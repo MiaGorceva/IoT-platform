@@ -594,7 +594,8 @@ window.translations.uk.useCases = [
     tags: ["дата-центр", "ІТ-моніторинг", "observability", "Prometheus", "Zabbix", "Kubernetes", "інцидент", "черговий"]
   },
   {
-    industry: "retail",
+    industry: "oilgas",
+    industries: ["oilgas", "retail"],
     industryLabel: "Мережа АЗС",
     title: "Втрати пального видно того ж дня, а не на інвентаризації наприкінці місяця",
     video: { id: "eN2P2gGkZW4", duration: "4:56" },

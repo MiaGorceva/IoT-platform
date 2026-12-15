@@ -209,11 +209,13 @@ window.translations.uk = {
   "uc.filter.manufacturing": "Виробництво",
   "uc.filter.agriculture": "Сільське господарство",
   "uc.filter.energy": "Енергетика",
+  "uc.filter.oilgas": "Нафта і газ",
   "uc.filter.environment": "Екологія",
   "uc.filter.smartcities": "Розумні міста",
   "uc.filter.retail": "Ритейл",
   "uc.filter.logistics": "Логістика",
   "uc.filter.construction": "Будівництво",
+  "uc.filter.datacenter": "ІТ і дата-центри",
   "uc.search.placeholder": "Пошук сценаріїв…",
 
   "uc.label.pain": "Проблема",

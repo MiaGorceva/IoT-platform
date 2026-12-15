@@ -595,7 +595,8 @@ window.translations.en.useCases = [
   tags: ["data center", "IT monitoring", "observability", "Prometheus", "Zabbix", "Kubernetes", "incident", "on-call"]
   },
   {
-    industry: "retail",
+    industry: "oilgas",
+    industries: ["oilgas", "retail"],
     industryLabel: "Fuel station network",
     title: "Fuel losses seen the same day, not at the month-end stock count",
     video: { id: "eN2P2gGkZW4", duration: "4:56" },

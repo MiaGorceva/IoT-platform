@@ -593,7 +593,8 @@ window.translations.ru.useCases = [
     tags: ["дата-центр", "ИТ-мониторинг", "observability", "Prometheus", "Zabbix", "Kubernetes", "инцидент", "дежурный"]
   },
   {
-    industry: "retail",
+    industry: "oilgas",
+    industries: ["oilgas", "retail"],
     industryLabel: "Сеть АЗС",
     title: "Потери топлива видно в тот же день, а не на инвентаризации в конце месяца",
     video: { id: "ax7YStc1Rjs", duration: "4:57" },

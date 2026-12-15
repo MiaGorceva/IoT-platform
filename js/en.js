@@ -208,11 +208,13 @@ window.translations.en = {
   "uc.filter.manufacturing": "Manufacturing",
   "uc.filter.agriculture": "Agriculture",
   "uc.filter.energy": "Energy",
+  "uc.filter.oilgas": "Oil & gas",
   "uc.filter.environment": "Environment",
   "uc.filter.smartcities": "Smart cities",
   "uc.filter.retail": "Retail",
   "uc.filter.logistics": "Logistics",
   "uc.filter.construction": "Construction",
+  "uc.filter.datacenter": "IT & data centers",
   "uc.search.placeholder": "Search use cases…",
 
   "uc.label.pain": "Pain",

@@ -1145,6 +1145,11 @@ button {
   margin-top: -0.1rem;
 }
 
+/* фишки отраслей: подряд слева, без растягивания по ширине (рядов стало два) */
+#ucFilters {
+  justify-content: flex-start;
+}
+
 #ucFilters .pill {
   cursor: pointer;
  /* transition:

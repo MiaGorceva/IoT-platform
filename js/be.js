@@ -207,11 +207,13 @@ window.translations.be = {
   "uc.filter.manufacturing": "Вытворчасць",
   "uc.filter.agriculture": "Сельская гаспадарка",
   "uc.filter.energy": "Энергетыка",
+  "uc.filter.oilgas": "Нафта і газ",
   "uc.filter.environment": "Экалогія",
   "uc.filter.smartcities": "Разумныя гарады",
   "uc.filter.retail": "Рытэйл",
   "uc.filter.logistics": "Лагістыка",
   "uc.filter.construction": "Будаўніцтва",
+  "uc.filter.datacenter": "ІТ і дата-цэнтры",
   "uc.search.placeholder": "Пошук па сцэнарыях…",
 
   "uc.label.pain": "Праблема",

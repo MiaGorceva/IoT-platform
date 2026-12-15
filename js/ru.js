@@ -207,11 +207,13 @@ window.translations.ru = {
   "uc.filter.manufacturing": "Производство",
   "uc.filter.agriculture": "Сельское хозяйство",
   "uc.filter.energy": "Энергетика",
+  "uc.filter.oilgas": "Нефть и газ",
   "uc.filter.environment": "Экология",
   "uc.filter.smartcities": "Умные города",
   "uc.filter.retail": "Ритейл",
   "uc.filter.logistics": "Логистика",
   "uc.filter.construction": "Строительство",
+  "uc.filter.datacenter": "ИТ и дата-центры",
   "uc.search.placeholder": "Поиск по сценариям…",
 
   "uc.label.pain": "Проблема",

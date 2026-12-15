@@ -593,7 +593,8 @@ window.translations.be.useCases = [
     tags: ["дата-цэнтр", "ІТ-маніторынг", "observability", "Prometheus", "Zabbix", "Kubernetes", "інцыдэнт", "дзяжурны"]
   },
   {
-    industry: "retail",
+    industry: "oilgas",
+    industries: ["oilgas", "retail"],
     industryLabel: "Сетка АЗС",
     title: "Страты паліва відаць у той жа дзень, а не на інвентарызацыі ў канцы месяца",
     video: { id: "eN2P2gGkZW4", duration: "4:56" },
